@@ -1,0 +1,59 @@
+1. Provide a high-level description (ie, using minimal amount of technical
+   jargon) of the project in no more than 200 words.
+
+   This code was about to re-affirm the atomic nature of matter by tracking the motion of particles undergoing Brownian
+   motion, fitting this data to Einstein’s model, and estimating Avogadro’s constant. As so in the first problem make
+   the particle representation where we define a data type called Blob in blob.py to represent a particle (aka blob). We
+   calculate the Euclidean distance with a string representation, methods to initials empty blob with adding pixels to
+   it. For the next problem we write the code for particle identification where each image is 640-by-480 pixels, and
+   each pixel is represented by a Color object which needs to be converted to a luminance value ranging from 0.0 (black)
+   to 255.0 (white). Whiter pixels correspond to beads (foreground) and blacker pixels to water (background). We break
+   the problem into three pieces: 1 - Reading the image.
+                                  2 - Classifying the pixels as foreground or background:
+                                         --> All monochrome luminance below "tau" was considered background and others
+                                             were considered foreground
+                                  3 - Finding blobs:
+                                         --> We call any group of 25 pixels as a bead and all the pixels are at the
+                                             center of the blob. The center-of-mass of a blob (or bead) is the average
+                                             of the x- and y-coordinates of its constituent pixels.
+
+   We use Instance variable, BlobFinder(), bf._findBlob(), bf.getBeads(pixels) with for loops, if statements, calling
+   functions to write the code. For third problem we track the particle, where we try to know how far does the bead
+   moves, while looking at the pictures every half second and if it moves away or disappears we can consider that it has
+   started or completed its journey. So to summarize it we try to know how far does a bead move every half second, so
+   we code a program called bead_tracker.py to help us with the following. Then for fourth problem we analyse the data.
+   Einstein's theory of Brownian motion comes in place which connects the properties of beads to properties of the
+   fluids in which beads are immersed. This amazing theory enables us to estimate Avogadro’s constant with an ordinary
+   microscope by observing the collective effect of millions of water molecules on the beads. In this are again three
+   more steps to make us explain: 1 - Estimating the self-diffusion constant
+                                          --> The radial displacements output by your bead_tracker.py program are
+                                              measured in pixels. To convert from pixels to meters, multiply by
+                                              0.175×10−6 (meters per pixel). The value of n is the count of the total
+                                              number of displacements read.
+                                  2 - Estimating the Boltzmann constant
+                                          --> Where we define ETA to its viscosity of water, RHO to the radius of the
+                                              beads, T (Temperature) to 297 degrees Kelvin, R as the ideal gas constant,
+                                              and converting meters to pixels.
+                                  3 - Estimating Avogadro’s constant
+                                          --> Where we estimate Avogadro’s constant as R / k and write to standard
+                                              output the two constants in scientific notation
+                                              (using the format string ’%e’) and separated by a space.
+
+2. Did you receive help from anyone? List their names, status (classmate, 
+   CS110 grad, TA, other), and the nature of help received.
+
+   Name               Status       Help Received
+   ----               ------       -------------
+
+   ...                ...          ...
+
+3. List any other comments here. Feel free to provide any feedback on how
+   much you learned from doing the assignment, and whether you enjoyed
+   doing it.
+
+   This project which is an adaptation of the Atomic Nature of Matter assignment developed at Princeton University by
+   David Botstein, Tamara Broderick, Ed Davisson, Daniel Marlow, William Ryu, and Kevin Wayne was a pretty fun, tricky
+   and an interesting project which was fun where I learned new things about Atomic Nature of Matter. I would look
+   forward to go in depth about this topic as this project reflected information in a different way than any other book
+   or theory, as it consisted coding which I love and theory too. I would love to work upon similar projects with unique
+   and interesting topics as this one.
